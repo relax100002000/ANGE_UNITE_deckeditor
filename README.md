@@ -27,5 +27,8 @@
 - 更新資料：`tools/scrape_atwiki_console.js`（在 atwiki 頁面的 Console 執行，產生 card_rows.txt）
 
 ## Release note
+20261130 v1.01
+1. Comment 欄新增「更新」按鈕，按下才儲存並顯示結果（取消離開輸入框時自動存檔）
+
 20261028 v1.00
 1. First release.
