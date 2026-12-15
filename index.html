@@ -10,6 +10,7 @@
 			(function(){
 				var v = '?v=' + Date.now();
 				document.write('<script src="js/card_info.js' + v + '"><\/script>');
+				document.write('<script src="js/alt_art.js' + v + '"><\/script>');
 				document.write('<script src="js/function.js' + v + '"><\/script>');
 			})();
 		</script>
@@ -196,12 +197,13 @@
 		</script>
 
 		<div id='cardinformation' style='border: solid; border-width: 2px; position: absolute; z-index: 999; background-color: white; visibility: hidden; margin: 150px 0px 0px 40px;'>
-			<span id="bigPicHint" title="Hold ALT to keep this preview open and frozen on the current card.">💡 Hold <b>ALT</b> to lock this preview · release to unlock</span>
+			<span id="bigPicHint" title="Hold ALT to keep this preview open and frozen on the current card.">💡 Hold <b>ALT</b> to lock this preview · release to unlock<br>🖼 點大圖：選異圖加入（牌組的卡＝替換卡圖）／ALT＋點牌組的卡也可替換</span>
 			<img id="cross" width="30px" height="30px" style='border-style: none; float: right; margin: 4px 6px 0 0; cursor: pointer;' src="img/cancel_icon.png" onclick="if(!window.bigPicLocked) $('#cardinformation').css('visibility', 'hidden');" onmouseover="if(!window.bigPicLocked) $('#cardinformation').css('visibility', 'hidden');">
 			<table>
 				<tr>
 					<td style="vertical-align: top;">
-						<img width="358px" height="500px" id="big_pic" style="border-radius: 18px;" alt="" src="img/empty.jpg" onclick="addDeck(this)">
+						<img width="358px" height="500px" id="big_pic" style="border-radius: 18px;" alt="" src="img/empty.jpg" onclick="onBigPicClick(this)">
+						<div id="bigPicArtInfo" style="display: none; text-align: center; font-size: 14px; color: #b26a00; margin-top: 4px;"></div>
 					</td>
 					<td style="vertical-align: top;">
 						<table id="infoTable" width="380px" border="1" style="border: solid; border-width: 1px; border-collapse: collapse;"></table>
