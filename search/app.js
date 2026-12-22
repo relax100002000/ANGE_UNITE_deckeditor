@@ -297,10 +297,11 @@ function renderActive(){
 	el('activeChips').innerHTML = html;
 	var b = el('filterBadge'); b.hidden = !n; b.textContent = n;
 }
+function banCls(c){ if(BAN_LIST.indexOf(c[ID]) != -1) return ' banned'; return LIMIT_LIST.indexOf(c[ID]) != -1 ? ' banned2' : ''; }
 function cardTile(x, i){
 	var c = x.c;
 	var dn = deckCopies(c);
-	return '<button class="card" data-idx="' + i + '"><div class="imgwrap"><img loading="lazy" decoding="async" src="' + esc(img(c[SRC])) + '" alt="">' + (dn ? '<span class="inDeck">×' + dn + '</span>' : '') + '</div>' +
+	return '<button class="card" data-idx="' + i + '"><div class="imgwrap' + banCls(c) + '"><img loading="lazy" decoding="async" src="' + esc(img(c[SRC])) + '" alt="">' + (dn ? '<span class="inDeck">×' + dn + '</span>' : '') + '</div>' +
 		'<div class="cap"><div class="cid">' + esc(c[ID]) + '</div><div class="cname">' + esc(c[NAME]) + '</div></div></button>';
 }
 var RES = [];
