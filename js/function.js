@@ -1338,6 +1338,10 @@ function showVersion()
 	str += "ANGE UNITE Deck Builder\n";
 	str += "(based on WIXOSS_deckeditor by ZZZ)\n";
 	str += "\n";
+	str += "20261222 v1.04\n";
+	str += "1.新增 search/index.html：手機友善的卡片搜尋頁 (可安裝成 App)，含搜尋語法、篩選面板、異圖切換、註解 (與組牌器共用)\n";
+	str += "2.搜尋頁新增組牌功能：底部可收合牌組列，牌組與 index.html 共用 (AUDeckNameList)；點卡加入／長按看詳細／長按牌組內的卡換異圖；匯出顯示 Deck Code，匯入貼上 Deck Code\n";
+	str += "\n";
 	str += "20261215 v1.03\n";
 	str += "1.プロモ新規カード PR-029～PR-049 改用官網公認イベント公告的卡圖 (img/card/，有 SAMPLE 浮水印)\n";
 	str += "2.新增 PR-039《ヴェノム666》(虹色アドバンススタート)、PR-046《フルバースト セニア》、PR-049《シールドバッシュ ルルーナ》\n";
