@@ -28,6 +28,9 @@
 - 更新資料：`tools/scrape_atwiki_console.js`（在 atwiki 頁面的 Console 執行，產生 card_rows.txt）
 
 ## Release note
+20261223 v1.07
+1.search/ 卡片搜尋頁：卡片詳細頁可左右滑切換上一張／下一張(往左滑＝下一張、往右滑＝上一張；短距離、上下或斜向滑動不會切換)
+
 20261222 v1.06
 1.搜尋頁卡片庫：禁止卡加紅色實線框、制限卡加橘色虛線框
 
